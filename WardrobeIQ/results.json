@@ -1,0 +1,246 @@
+{
+  "node": "v22.16.0",
+  "platform": "linux",
+  "checks": [
+    {
+      "name": "University produces complete outfits",
+      "result": "PASS"
+    },
+    {
+      "name": "Gym overrides Old Money",
+      "result": "PASS"
+    },
+    {
+      "name": "Cold rainy context requires warm rain-safe outerwear and rain-safe shoes",
+      "result": "PASS"
+    },
+    {
+      "name": "Missing shoes returns no valid result",
+      "result": "PASS"
+    },
+    {
+      "name": "Style preference changes scores",
+      "result": "PASS"
+    },
+    {
+      "name": "Purchase count equals incremental exhaustive combinations",
+      "result": "PASS"
+    },
+    {
+      "name": "Purchase does not mutate wardrobe",
+      "result": "PASS"
+    },
+    {
+      "name": "Gap candidates sorted by additional combinations",
+      "result": "PASS"
+    },
+    {
+      "name": "Beam width caps final candidates",
+      "result": "PASS"
+    },
+    {
+      "name": "Invalid gym purchase adds zero combinations",
+      "result": "PASS"
+    }
+  ],
+  "bench": [
+    {
+      "garments": 19,
+      "beam": {
+        "medianMs": 0.34,
+        "expanded": 114,
+        "best": 94.2,
+        "final": 12
+      },
+      "exhaustive": {
+        "medianMs": 1.016,
+        "expanded": 414,
+        "best": 94.2,
+        "final": 288
+      }
+    },
+    {
+      "garments": 57,
+      "beam": {
+        "medianMs": 1.654,
+        "expanded": 414,
+        "best": 94.2,
+        "final": 12
+      },
+      "exhaustive": {
+        "medianMs": 44.517,
+        "expanded": 26154,
+        "best": 94.2,
+        "final": 23328
+      }
+    },
+    {
+      "garments": 114,
+      "beam": {
+        "medianMs": 0.722,
+        "expanded": 828,
+        "best": 94.2,
+        "final": 12
+      },
+      "exhaustive": {
+        "medianMs": 675.591,
+        "expanded": 394884,
+        "best": 94.2,
+        "final": 373248
+      }
+    }
+  ],
+  "example": {
+    "context": {
+      "occasion": "University",
+      "temp": 18,
+      "rain": false,
+      "style": "Old Money"
+    },
+    "recommendation": {
+      "parts": [
+        {
+          "id": "t1",
+          "name": "White Oxford shirt",
+          "category": "Top",
+          "colour": "White",
+          "style": "Old Money",
+          "allowed": [
+            "University",
+            "Dinner",
+            "Work"
+          ],
+          "warmth": 1,
+          "rain": false
+        },
+        {
+          "id": "b1",
+          "name": "Beige chinos",
+          "category": "Bottom",
+          "colour": "Beige",
+          "style": "Old Money",
+          "allowed": [
+            "University",
+            "Dinner",
+            "Work"
+          ],
+          "warmth": 1,
+          "rain": false
+        },
+        {
+          "id": "s2",
+          "name": "Brown loafers",
+          "category": "Shoes",
+          "colour": "Brown",
+          "style": "Old Money",
+          "allowed": [
+            "Dinner",
+            "Work",
+            "University"
+          ],
+          "warmth": 1,
+          "rain": false
+        }
+      ],
+      "score": 100
+    },
+    "purchase": {
+      "count": 24,
+      "base": 96,
+      "best": {
+        "parts": [
+          {
+            "id": "t4",
+            "name": "Navy knit polo",
+            "category": "Top",
+            "colour": "Navy",
+            "style": "Old Money",
+            "allowed": [
+              "University",
+              "Dinner",
+              "Work"
+            ],
+            "warmth": 2,
+            "rain": false
+          },
+          {
+            "id": "b1",
+            "name": "Beige chinos",
+            "category": "Bottom",
+            "colour": "Beige",
+            "style": "Old Money",
+            "allowed": [
+              "University",
+              "Dinner",
+              "Work"
+            ],
+            "warmth": 1,
+            "rain": false
+          },
+          {
+            "id": "p2",
+            "name": "White leather sneakers",
+            "category": "Shoes",
+            "colour": "White",
+            "style": "Minimal",
+            "allowed": [
+              "University",
+              "Dinner",
+              "Work"
+            ],
+            "warmth": 1,
+            "rain": false
+          }
+        ],
+        "score": 90
+      },
+      "baseline": {
+        "parts": [
+          {
+            "id": "t1",
+            "name": "White Oxford shirt",
+            "category": "Top",
+            "colour": "White",
+            "style": "Old Money",
+            "allowed": [
+              "University",
+              "Dinner",
+              "Work"
+            ],
+            "warmth": 1,
+            "rain": false
+          },
+          {
+            "id": "b1",
+            "name": "Beige chinos",
+            "category": "Bottom",
+            "colour": "Beige",
+            "style": "Old Money",
+            "allowed": [
+              "University",
+              "Dinner",
+              "Work"
+            ],
+            "warmth": 1,
+            "rain": false
+          },
+          {
+            "id": "s2",
+            "name": "Brown loafers",
+            "category": "Shoes",
+            "colour": "Brown",
+            "style": "Old Money",
+            "allowed": [
+              "Dinner",
+              "Work",
+              "University"
+            ],
+            "warmth": 1,
+            "rain": false
+          }
+        ],
+        "score": 100
+      }
+    }
+  }
+}

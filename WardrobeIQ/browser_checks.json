@@ -1,0 +1,33 @@
+{
+  "browser": "Chromium",
+  "checks": [
+    {
+      "name": "Wardrobe browsing and category filter",
+      "result": "PASS"
+    },
+    {
+      "name": "Outfit generation and visual board",
+      "result": "PASS"
+    },
+    {
+      "name": "Purchase assessment rendered",
+      "result": "PASS"
+    },
+    {
+      "name": "Gap ranking rendered",
+      "result": "PASS"
+    },
+    {
+      "name": "Manual garment registration",
+      "result": "PASS"
+    },
+    {
+      "name": "Mobile styling screen fits viewport",
+      "result": "PASS"
+    },
+    {
+      "name": "No browser script errors during smoke test",
+      "result": "PASS"
+    }
+  ]
+}
